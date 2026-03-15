@@ -1,0 +1,332 @@
+.main-bg{
+    background-image: url("../images/login_screen.jpg") ;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.contain-bg{
+    border-radius: 10px 10px;
+    background-color: #9291b7;
+    margin: 15px;
+    padding: 20px;
+}
+.font-ch{
+    font-family: 'Roboto', sans-serif;
+    color: aliceblue;
+    margin-top: 5px;
+}
+.margin-top-10{
+    margin-top: 10px;
+}
+.margin-10{
+    margin: 10px;
+}
+.a-dec{
+    text-decoration: none;
+}
+.a-dec:hover, .a-dec:focus{
+    text-decoration: none;
+}
+.a-sty{
+    color: #fff;
+    text-decoration: none;
+}
+.a-sty:hover, .a-sty:focus{
+    color: #caceff;
+    text-decoration: none;
+}
+
+.a-sty2{
+    color: aliceblue;
+    text-decoration: none;
+}
+.a-sty2:hover, .a-sty2:focus{
+    color: #caceff;
+    text-decoration: none;
+}
+.a-sty3{
+    color: aliceblue;
+    text-decoration: none;
+}
+.a-sty3:hover, .a-sty3:focus{
+    color: #6771df;
+    text-decoration: none;
+}
+
+.a-sty-zoom{
+    text-decoration: none;
+    transition: all .2s ease-in-out;
+}
+.a-sty-zoom:hover, .a-sty-zoom:focus{
+    background-color: transparent !important;
+    transform: scale(1);
+    text-decoration: none;
+}
+#footer{
+    margin: 10px !important;
+    text-align: right;
+    font-family: Poppins,sans-serif; 
+    font-size: 15px;
+    color: #413c3c;
+}
+#box-time { 
+    border-radius: 5px;
+    background: #f0f0f0;
+    padding: 20px 10px; 
+    margin: 0px 5px 20px;
+    font-size: 14.9px;
+    width: 200px;
+    height: auto !important;
+    transition: all .2s ease-in-out;
+ }
+#box1 { 
+    border-radius: 5px;
+    background: #9291;
+    padding: 10px; 
+    width: 200px;
+    height: 150px; 
+    transition: all .2s ease-in-out;
+ }
+ 
+#box1:hover { 
+    border-radius: 5px;
+    background: #9291b7;
+    padding: 10px; 
+    width: 200px;
+    height: 150px; 
+    transform: scale(1.1);
+}
+
+#box-menu { 
+    border-radius: 5px 5px;
+    background: #f0f0f0;
+    padding: 10px 20px; 
+    margin: 5px;
+    width: 200px; 
+    transition: all .2s ease-in-out;
+    font-size: 12px;
+    color: rgb(13, 21, 27);
+    font-family: Poppins,sans-serif; 
+    list-style-type: none;
+    text-decoration: none;
+ }
+ #box-menu:hover, #box-menu-active:hover { 
+    border-radius: 10px 10px;
+    background: #b19dd1;
+    padding: 15px 20px; 
+    width: 200px;
+    transform: scale(1);
+    text-decoration: none;
+}
+#logo-zoom { 
+    transition: all .2s ease-in-out;
+ }
+ #logo-zoom:hover { 
+    padding: 5px; 
+    transform: scale(1);
+}
+
+#box-menu-active{
+    border-radius: 15px 15px;
+    background: #9291b7;
+    padding: 10px 20px; 
+    margin: 5px;
+    width: 200px; 
+    transition: all .2s ease-in-out;
+    font-size: 12px;
+    color: rgb(40, 43, 46);
+    font-family: Poppins,sans-serif; 
+    list-style-type: none; 
+    text-decoration: none;
+}
+#box-menu-header { 
+    border-radius: 10px 10px;
+    background: #ffb850;
+    padding: 10px 20px; 
+    margin: 0px;
+    width: 200px; 
+    transition: all .2s ease-in-out;
+    font-size: 12px;
+    color: aliceblue;
+    font-family: Poppins,sans-serif; 
+    list-style-type: none;
+ }
+ #box-dashborad{
+    border-radius: 15px 15px;
+    background: ivory;
+    padding: 20px; 
+    height: 150px; 
+    transition: all .2s ease-in-out;
+ }
+
+ #bottom-dashborad-bottom {
+    bottom: 5px;
+    right:30px;
+    position: absolute;
+    margin-right: auto;
+    margin-left: auto;
+    font-family: Poppins,sans-serif; 
+    font-size: 15px;
+    color: #413c3c;
+    transition: all .2s ease-in-out;
+  }
+  #bottom-dashborad-bottom:hover {
+    padding: 5px; 
+    transform: scale(1);
+    text-decoration: none;
+  }
+
+  #box-chart{
+    margin: 10px;
+    text-align: center; 
+    font-size: 25px;
+    transition: all .2s ease-in-out;
+ }
+
+ #report-box1 { 
+    border-radius: 5px 5px;
+    background-color: #8badbbb0; 
+    color: #fff;
+    transition: all .2s ease-in-out; 
+}
+#report-box1:hover { 
+    transform: scale(1.2); 
+}
+
+#report-box2 { 
+    border-radius: 5px 5px;
+    background-color: #92bfa8; 
+    color: #fff;
+    transition: all .2s ease-in-out; 
+}
+#report-box2:hover { 
+    transform: scale(1.2); 
+}
+
+#report-box3 { 
+    border-radius: 5px 5px;
+    background-color: #937aa287; 
+    color: #fff;
+    transition: all .2s ease-in-out; 
+}
+#report-box3:hover { 
+    transform: scale(1.2); 
+}
+
+#report-box4 { 
+    border-radius: 5px 5px;
+    background-color: #aa836882; 
+    color: #fff;
+    transition: all .2s ease-in-out; 
+}
+#report-box4:hover { 
+    transform: scale(1.2); 
+}
+
+.custom-btn {
+    margin-top: 30px;
+	width: 50%;
+    height: 55px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-weight: 500;
+    color: #000;
+    background-color: rgb(133, 235, 172);
+    border: none;
+    border-radius: 3px;
+    -webkit-box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.1);
+    -webkit-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    cursor: pointer;
+    outline: none;
+    }
+  
+  .custom-btn:hover {
+    background-color: #15f29c;
+    -webkit-box-shadow: 0px 5px 5px rgba(2, 78, 48, 0.3);
+            box-shadow: 0px 5px 5px rgba(5, 84, 53, 0.3);
+    color: #fff;
+    -webkit-transform: translateY(-5px);
+            transform: translateY(-5px);
+  }
+
+  .add-btn{
+      background-color: #25cd9f;
+  }
+
+  .add-btn:hover{
+    border-radius: 3px;
+    background-color: #0ac47cc5;
+}
+.add-btn2{
+    background-color: #9190d4;
+}
+
+.add-btn2:hover{
+  border-radius: 3px;
+    background-color: #5e5d97;
+}
+ 
+.due-btn{
+    background-color: #cd8225c7;
+}
+
+.due-btn:hover{
+  border-radius: 3px;
+  background-color: #744206c7;
+}
+
+
+
+#name-sty{
+    margin-top: 0px;
+    text-transform: capitalize;
+}
+
+.padding-0{
+    padding: 0px !important;
+}
+
+.setting-tab{
+    width: 164;
+    margin-right: 5px !important;
+    text-align: center;
+    color: #413c3c !important;
+}
+
+.height50px{
+    height: 50px;
+}
+
+.marPad0{
+    margin: 0px;  
+    padding: 0px;                
+}
+.padTop5{
+    padding-top: 5px;
+}
+
+.margin0{
+    margin: 0px;
+}
+.plus-btn{
+    font-size: 19px;
+    margin: 0px !important;
+}
+
+.recipt_header{
+    text-align: center !important; 
+    font-size:13px; 
+    margin:0px; 
+    padding: 10px;
+
+}
+.recipt-image{
+    height: 100px;
+}
+
+.pad5{
+    padding: 5px !important;
+}

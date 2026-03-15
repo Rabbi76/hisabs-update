@@ -1,0 +1,619 @@
+[27-Jun-2019 14:52:00 UTC] PHP Fatal error:  session_start(): Failed to initialize storage module: user (path: sessions) in /home/hisabsco/demo.hisabs.com/vendor/codeigniter/framework/system/libraries/Session/Session.php on line 143
+[27-Jun-2019 21:07:35 Asia/Dhaka] PHP Fatal error:  Call to a member function row_array() on boolean in /home/hisabsco/demo.hisabs.com/application/controllers/Sales.php on line 437
+[27-Jun-2019 21:08:04 Asia/Dhaka] PHP Fatal error:  Call to a member function row_array() on boolean in /home/hisabsco/demo.hisabs.com/application/controllers/Sales.php on line 437
+[27-Jun-2019 21:09:09 Asia/Dhaka] PHP Fatal error:  Call to a member function row_array() on boolean in /home/hisabsco/demo.hisabs.com/application/controllers/Sales.php on line 437
+[27-Jun-2019 21:23:59 Asia/Dhaka] Invalid email address: <br />Invalid email address: <br />Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br /><pre>User-Agent: CodeIgniter
+Date: Thu, 27 Jun 2019 21:23:58 +0600
+From: &quot;Hisabs&quot; &lt;&gt;
+Return-Path: &lt;&gt;
+Reply-To: &lt;&gt;
+X-Mailer: POS
+X-Priority: 3 (Normal)
+Message-ID: &lt;5d14df8f097f8&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_5d14df8f09846&quot;
+=?UTF-8?Q?Sales=20Receipt?=
+This is a multi-part message in MIME format.
+Your email application may not support this format.
+
+--B_ALT_5d14df8f09846
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Hisabs
+Moghbazer
+01932321881
+
+Sales Receipt
+27/06/2019 09:21:40 pm
+
+Customer: Code Surfer
+Phone Number: 1932321881
+Address : Greenway Road, Moghbazer, Dhaka
+Sale ID: POS 1
+Employee: Head Admin
+
+Desc
+Price
+Qty.
+Total
+
+
+1. Shirt - 1
+BDT 500.00
+1
+BDT 500.00
+
+ Sub Total
+BDT 500.00
+
+
+
+Total
+BDT 500.00
+
+[-] Cash
+BDT 500.00
+
+ Change Due
+BDT 0.00
+
+ In Word: Five Hundred Taka Only
+
+
+* Any product you return must be in the same condition you received it and
+in the original packaging. Please keep the receipt *
+
+
+--B_ALT_5d14df8f09846
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+
+=3Cdiv id=3D=22receipt=5Fwrapper=22 style=3D=22width:100=25=3B=22=3E
+	=3Cdiv id=3D=22receipt=5Fheader=22 style=3D=22text-align:center=3B=22=3E
+	=09
+		=3Cdiv id=3D=22company=5Fname=22 style=3D=22font-size:150=25=3B font-weig=
+ht:bold=3B=22=3EHisabs=3C/div=3E
+				=3Cdiv id=3D=22company=5Faddress=22=3EMoghbazer =3C/div=3E
+				=3Cdiv =3E01932321881=3C/div=3E
+				=3Cdiv id=3D=22company=5Fphone=22=3E=3C/div=3E
+		=3Cbr=3E
+		=3Cdiv id=3D=22sale=5Freceipt=22=3ESales Receipt=3C/div=3E
+		=3Cdiv id=3D=22sale=5Ftime=22=3E27/06/2019 09:21:40 pm=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Cdiv id=3D=22receipt=5Fgeneral=5Finfo=22 style=3D=22text-align:left=3B=
+=22=3E
+					=3Cdiv id=3D=22customer=22=3ECustomer: Code Surfer=3C/div=3E
+									=3Cdiv =3EPhone Number: 1932321881=3C/div=3E
+									=3Cdiv id=3D=22customer=22=3EAddress : Greenway Road, Moghbazer, D=
+haka=3C/div=3E
+						=3Cdiv id=3D=22sale=5Fid=22=3ESale ID: POS 1=3C/div=3E
+		=3Cdiv id=3D=22employee=22=3EEmployee: Head Admin=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Ctable id=3D=22receipt=5Fitems=22 style=3D=22text-align:left=3Bwidth:100=
+=25=3B=22=3E
+		=3Ctr=3E
+			=3Cth style=3D=22width:40=25=3B=22=3EDesc=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EPrice=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EQty.=3C/th=3E
+			=3Cth style=3D=22width:20=25=3Btext-align:right=3B=22=3ETotal=3C/th=3E
+		=3C/tr=3E
+ 			=3Ctr=3E
+				=3Ctd=3E1. Shirt - 1								=3C/td=3E
+				=3Ctd=3EBDT 500.00=3C/td=3E
+				=3Ctd=3E1=3C/td=3E
+				=3Ctd style=3D=22text-align:right=3B=22=3EBDT 500.00=3C/td=3E
+			=3C/tr=3E
+	=09
+		=09
+		=09
+ =3Ctd colspan=3D=223=22 style=3D=22text-align:right=3Bborder-top:2px solid=
+ =23000000=3B=22=3ESub Total=3C/td=3E
+		=3Ctd style=3D=22text-align:right=3Bborder-top:2px solid =23000000=3B=22=
+=3EBDT 500.00=3C/td=3E
+ 		=20
+					 		=3Ctr=3E
+		=3C/tr=3E
+	=09
+	=09
+		=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22border-top: 2px solid black=3B font-w=
+eight: bold=3B text-align:right=3B=22=3ETotal=3C/td=3E
+			=3Ctd style=3D=22border-top: 2px solid black=3B font-weight: bold=3B tex=
+t-align:right=22=3EBDT 500.00=3C/td=3E
+		=3C/tr=3E
+
+=09
+					=3Ctr=3E
+				=3Ctd colspan=3D=223=22 style=3D=22text-align:right=3B=22=3E=5B-=5D Cas=
+h =3C/td=3E
+				=3Ctd style=3D=22text-align:right=3B=22=3EBDT 500.00=3C/td=3E
+			=3C/tr=3E
+	=09
+				=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22text-align:right=3B font-weight: bold=
+=3B=22=3E Change Due =3C/td=3E
+			=3Ctd style=3D=22text-align:right=3B font-weight: bold=3B=22=3EBDT 0.00=
+=3C/td=3E
+		=3C/tr=3E
+
+	=3C/table=3E
+ =3Cp style=3D=22font-size:13px=3B padding:0px=3B text-align: left=3B=22=3E=
+In Word: Five Hundred Taka Only=3C/p=3E
+ =3Cbr=3E
+	=3Cdiv id=3D=22sale=5Freturn=5Fpolicy=22 style=3D=22text-align:center=22=
+=3E
+		=2A Any product you return must be in the same condition you received it =
+and in the original packaging. Please keep the receipt =2A	=3C/div=3E
+
+=3C/div=3E
+
+--B_ALT_5d14df8f09846--</pre>
+[27-Jun-2019 21:31:14 Asia/Dhaka] Invalid email address: <br />Invalid email address: <br />Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br /><pre>User-Agent: CodeIgniter
+Date: Thu, 27 Jun 2019 21:31:13 +0600
+From: &quot;Hisabs&quot; &lt;&gt;
+Return-Path: &lt;&gt;
+Reply-To: &lt;&gt;
+X-Mailer: POS
+X-Priority: 3 (Normal)
+Message-ID: &lt;5d14e14204fa3&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_5d14e14205000&quot;
+=?UTF-8?Q?Sales=20Receipt?=
+This is a multi-part message in MIME format.
+Your email application may not support this format.
+
+--B_ALT_5d14e14205000
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Hisabs
+Moghbazer, Dhaka, Bangladesh
+01932321881
+
+Sales Receipt
+27/06/2019 09:31:11 pm
+
+Customer: Code Surfer
+Phone Number: 1932321881
+Address : Greenway Road, Moghbazer, Dhaka
+Sale ID: POS 2
+Employee: Head Admin
+
+Desc
+Price
+Qty.
+Total
+
+
+2. Pant - 1
+BDT 550.00
+1
+BDT 550.00
+
+ Sub Total
+BDT 550.00
+
+
+
+Total
+BDT 550.00
+
+ Amount Due
+BDT 550.00
+
+ In Word: Five Hundred and Fifty Taka Only
+
+
+* Any product you return must be in the same condition you received it and
+in the original packaging. Please keep the receipt *
+
+
+--B_ALT_5d14e14205000
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+
+=3Cdiv id=3D=22receipt=5Fwrapper=22 style=3D=22width:100=25=3B=22=3E
+	=3Cdiv id=3D=22receipt=5Fheader=22 style=3D=22text-align:center=3B=22=3E
+	=09
+		=3Cdiv id=3D=22company=5Fname=22 style=3D=22font-size:150=25=3B font-weig=
+ht:bold=3B=22=3EHisabs=3C/div=3E
+				=3Cdiv id=3D=22company=5Faddress=22=3EMoghbazer, Dhaka, Bangladesh=3C/d=
+iv=3E
+				=3Cdiv =3E01932321881=3C/div=3E
+				=3Cdiv id=3D=22company=5Fphone=22=3E=3C/div=3E
+		=3Cbr=3E
+		=3Cdiv id=3D=22sale=5Freceipt=22=3ESales Receipt=3C/div=3E
+		=3Cdiv id=3D=22sale=5Ftime=22=3E27/06/2019 09:31:11 pm=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Cdiv id=3D=22receipt=5Fgeneral=5Finfo=22 style=3D=22text-align:left=3B=
+=22=3E
+					=3Cdiv id=3D=22customer=22=3ECustomer: Code Surfer=3C/div=3E
+									=3Cdiv =3EPhone Number: 1932321881=3C/div=3E
+									=3Cdiv id=3D=22customer=22=3EAddress : Greenway Road, Moghbazer, D=
+haka=3C/div=3E
+						=3Cdiv id=3D=22sale=5Fid=22=3ESale ID: POS 2=3C/div=3E
+		=3Cdiv id=3D=22employee=22=3EEmployee: Head Admin=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Ctable id=3D=22receipt=5Fitems=22 style=3D=22text-align:left=3Bwidth:100=
+=25=3B=22=3E
+		=3Ctr=3E
+			=3Cth style=3D=22width:40=25=3B=22=3EDesc=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EPrice=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EQty.=3C/th=3E
+			=3Cth style=3D=22width:20=25=3Btext-align:right=3B=22=3ETotal=3C/th=3E
+		=3C/tr=3E
+ 			=3Ctr=3E
+				=3Ctd=3E2. Pant - 1 								=3C/td=3E
+				=3Ctd=3EBDT 550.00=3C/td=3E
+				=3Ctd=3E1=3C/td=3E
+				=3Ctd style=3D=22text-align:right=3B=22=3EBDT 550.00=3C/td=3E
+			=3C/tr=3E
+	=09
+		=09
+		=09
+ =3Ctd colspan=3D=223=22 style=3D=22text-align:right=3Bborder-top:2px solid=
+ =23000000=3B=22=3ESub Total=3C/td=3E
+		=3Ctd style=3D=22text-align:right=3Bborder-top:2px solid =23000000=3B=22=
+=3EBDT 550.00=3C/td=3E
+ 		=20
+					 		=3Ctr=3E
+		=3C/tr=3E
+	=09
+	=09
+		=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22border-top: 2px solid black=3B font-w=
+eight: bold=3B text-align:right=3B=22=3ETotal=3C/td=3E
+			=3Ctd style=3D=22border-top: 2px solid black=3B font-weight: bold=3B tex=
+t-align:right=22=3EBDT 550.00=3C/td=3E
+		=3C/tr=3E
+
+=09
+	=09
+				=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22text-align:right=3B font-weight: bold=
+=3B=22=3E Amount Due =3C/td=3E
+			=3Ctd style=3D=22text-align:right=3B font-weight: bold=3B=22=3EBDT 550.0=
+0=3C/td=3E
+		=3C/tr=3E
+
+	=3C/table=3E
+ =3Cp style=3D=22font-size:13px=3B padding:0px=3B text-align: left=3B=22=3E=
+In Word: Five Hundred and Fifty Taka Only=3C/p=3E
+ =3Cbr=3E
+	=3Cdiv id=3D=22sale=5Freturn=5Fpolicy=22 style=3D=22text-align:center=22=
+=3E
+		=2A Any product you return must be in the same condition you received it =
+and in the original packaging. Please keep the receipt =2A	=3C/div=3E
+
+=3C/div=3E
+
+--B_ALT_5d14e14205000--</pre>
+[27-Jun-2019 21:31:29 Asia/Dhaka] Invalid email address: <br />Invalid email address: <br />Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br /><pre>User-Agent: CodeIgniter
+Date: Thu, 27 Jun 2019 21:31:28 +0600
+From: &quot;Hisabs&quot; &lt;&gt;
+Return-Path: &lt;&gt;
+Reply-To: &lt;&gt;
+X-Mailer: POS
+X-Priority: 3 (Normal)
+Message-ID: &lt;5d14e151057ef&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_5d14e151058b1&quot;
+=?UTF-8?Q?Sales=20Receipt?=
+This is a multi-part message in MIME format.
+Your email application may not support this format.
+
+--B_ALT_5d14e151058b1
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Hisabs
+Moghbazer, Dhaka, Bangladesh
+01932321881
+
+Sales Receipt
+27/06/2019 09:31:11 pm
+
+Customer: Code Surfer
+Phone Number: 1932321881
+Address : Greenway Road, Moghbazer, Dhaka
+Sale ID: POS 2
+Employee: Head Admin
+
+Desc
+Price
+Qty.
+Total
+
+
+2. Pant - 1
+BDT 550.00
+1
+BDT 550.00
+
+ Sub Total
+BDT 550.00
+
+
+
+Total
+BDT 550.00
+
+ Amount Due
+BDT 550.00
+
+ In Word: Five Hundred and Fifty Taka Only
+
+
+* Any product you return must be in the same condition you received it and
+in the original packaging. Please keep the receipt *
+
+
+--B_ALT_5d14e151058b1
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+
+=3Cdiv id=3D=22receipt=5Fwrapper=22 style=3D=22width:100=25=3B=22=3E
+	=3Cdiv id=3D=22receipt=5Fheader=22 style=3D=22text-align:center=3B=22=3E
+	=09
+		=3Cdiv id=3D=22company=5Fname=22 style=3D=22font-size:150=25=3B font-weig=
+ht:bold=3B=22=3EHisabs=3C/div=3E
+				=3Cdiv id=3D=22company=5Faddress=22=3EMoghbazer, Dhaka, Bangladesh=3C/d=
+iv=3E
+				=3Cdiv =3E01932321881=3C/div=3E
+				=3Cdiv id=3D=22company=5Fphone=22=3E=3C/div=3E
+		=3Cbr=3E
+		=3Cdiv id=3D=22sale=5Freceipt=22=3ESales Receipt=3C/div=3E
+		=3Cdiv id=3D=22sale=5Ftime=22=3E27/06/2019 09:31:11 pm=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Cdiv id=3D=22receipt=5Fgeneral=5Finfo=22 style=3D=22text-align:left=3B=
+=22=3E
+					=3Cdiv id=3D=22customer=22=3ECustomer: Code Surfer=3C/div=3E
+									=3Cdiv =3EPhone Number: 1932321881=3C/div=3E
+									=3Cdiv id=3D=22customer=22=3EAddress : Greenway Road, Moghbazer, D=
+haka=3C/div=3E
+						=3Cdiv id=3D=22sale=5Fid=22=3ESale ID: POS 2=3C/div=3E
+		=3Cdiv id=3D=22employee=22=3EEmployee: Head Admin=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Ctable id=3D=22receipt=5Fitems=22 style=3D=22text-align:left=3Bwidth:100=
+=25=3B=22=3E
+		=3Ctr=3E
+			=3Cth style=3D=22width:40=25=3B=22=3EDesc=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EPrice=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EQty.=3C/th=3E
+			=3Cth style=3D=22width:20=25=3Btext-align:right=3B=22=3ETotal=3C/th=3E
+		=3C/tr=3E
+ 			=3Ctr=3E
+				=3Ctd=3E2. Pant - 1 								=3C/td=3E
+				=3Ctd=3EBDT 550.00=3C/td=3E
+				=3Ctd=3E1=3C/td=3E
+				=3Ctd style=3D=22text-align:right=3B=22=3EBDT 550.00=3C/td=3E
+			=3C/tr=3E
+	=09
+		=09
+		=09
+ =3Ctd colspan=3D=223=22 style=3D=22text-align:right=3Bborder-top:2px solid=
+ =23000000=3B=22=3ESub Total=3C/td=3E
+		=3Ctd style=3D=22text-align:right=3Bborder-top:2px solid =23000000=3B=22=
+=3EBDT 550.00=3C/td=3E
+ 		=20
+					 		=3Ctr=3E
+		=3C/tr=3E
+	=09
+	=09
+		=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22border-top: 2px solid black=3B font-w=
+eight: bold=3B text-align:right=3B=22=3ETotal=3C/td=3E
+			=3Ctd style=3D=22border-top: 2px solid black=3B font-weight: bold=3B tex=
+t-align:right=22=3EBDT 550.00=3C/td=3E
+		=3C/tr=3E
+
+=09
+	=09
+				=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22text-align:right=3B font-weight: bold=
+=3B=22=3E Amount Due =3C/td=3E
+			=3Ctd style=3D=22text-align:right=3B font-weight: bold=3B=22=3EBDT 550.0=
+0=3C/td=3E
+		=3C/tr=3E
+
+	=3C/table=3E
+ =3Cp style=3D=22font-size:13px=3B padding:0px=3B text-align: left=3B=22=3E=
+In Word: Five Hundred and Fifty Taka Only=3C/p=3E
+ =3Cbr=3E
+	=3Cdiv id=3D=22sale=5Freturn=5Fpolicy=22 style=3D=22text-align:center=22=
+=3E
+		=2A Any product you return must be in the same condition you received it =
+and in the original packaging. Please keep the receipt =2A	=3C/div=3E
+
+=3C/div=3E
+
+--B_ALT_5d14e151058b1--</pre>
+[28-Jun-2019 09:04:47 Asia/Dhaka] Invalid email address: <br />Invalid email address: <br />Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.<br /><pre>User-Agent: CodeIgniter
+Date: Fri, 28 Jun 2019 09:04:47 +0600
+From: &quot;Hisabs&quot; &lt;&gt;
+Return-Path: &lt;&gt;
+Reply-To: &lt;&gt;
+X-Mailer: POS
+X-Priority: 3 (Normal)
+Message-ID: &lt;5d1583cf975e9&gt;
+Mime-Version: 1.0
+Content-Type: multipart/alternative; boundary=&quot;B_ALT_5d1583cf97646&quot;
+=?UTF-8?Q?Sales=20Receipt?=
+This is a multi-part message in MIME format.
+Your email application may not support this format.
+
+--B_ALT_5d1583cf97646
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Hisabs
+Moghbazer
+01932321881
+
+Sales Receipt
+28/06/2019 09:03:29 am
+
+Customer: Code Surfer
+Phone Number: 1932321881
+Address : Greenway Road, Moghbazer, Dhaka
+Sale ID: POS 3
+Employee: Head Admin
+
+Desc
+Price
+Qty.
+Total
+
+
+2. Pant - 1
+BDT 550.00
+1
+BDT 550.00
+
+1. Shirt - 1
+BDT 500.00
+1
+BDT 500.00
+
+ Sub Total
+BDT 1,050.00
+
+
+
+Total
+BDT 1,050.00
+
+[-] Cash
+BDT 1,050.00
+
+ Change Due
+BDT 0.00
+
+ In Word: One Thousand and Fifty Taka Only
+
+
+* Any product you return must be in the same condition you received it and
+in the original packaging. Please keep the receipt *
+
+
+--B_ALT_5d1583cf97646
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+
+=3Cdiv id=3D=22receipt=5Fwrapper=22 style=3D=22width:100=25=3B=22=3E
+	=3Cdiv id=3D=22receipt=5Fheader=22 style=3D=22text-align:center=3B=22=3E
+	=09
+		=3Cdiv id=3D=22company=5Fname=22 style=3D=22font-size:150=25=3B font-weig=
+ht:bold=3B=22=3EHisabs=3C/div=3E
+				=3Cdiv id=3D=22company=5Faddress=22=3EMoghbazer =3C/div=3E
+				=3Cdiv =3E01932321881=3C/div=3E
+				=3Cdiv id=3D=22company=5Fphone=22=3E=3C/div=3E
+		=3Cbr=3E
+		=3Cdiv id=3D=22sale=5Freceipt=22=3ESales Receipt=3C/div=3E
+		=3Cdiv id=3D=22sale=5Ftime=22=3E28/06/2019 09:03:29 am=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Cdiv id=3D=22receipt=5Fgeneral=5Finfo=22 style=3D=22text-align:left=3B=
+=22=3E
+					=3Cdiv id=3D=22customer=22=3ECustomer: Code Surfer=3C/div=3E
+									=3Cdiv =3EPhone Number: 1932321881=3C/div=3E
+									=3Cdiv id=3D=22customer=22=3EAddress : Greenway Road, Moghbazer, D=
+haka=3C/div=3E
+						=3Cdiv id=3D=22sale=5Fid=22=3ESale ID: POS 3=3C/div=3E
+		=3Cdiv id=3D=22employee=22=3EEmployee: Head Admin=3C/div=3E
+	=3C/div=3E
+=09
+	=3Cbr=3E
+
+	=3Ctable id=3D=22receipt=5Fitems=22 style=3D=22text-align:left=3Bwidth:100=
+=25=3B=22=3E
+		=3Ctr=3E
+			=3Cth style=3D=22width:40=25=3B=22=3EDesc=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EPrice=3C/th=3E
+			=3Cth style=3D=22width:20=25=3B=22=3EQty.=3C/th=3E
+			=3Cth style=3D=22width:20=25=3Btext-align:right=3B=22=3ETotal=3C/th=3E
+		=3C/tr=3E
+ 			=3Ctr=3E
+				=3Ctd=3E2. Pant - 1 								=3C/td=3E
+				=3Ctd=3EBDT 550.00=3C/td=3E
+				=3Ctd=3E1=3C/td=3E
+				=3Ctd style=3D=22text-align:right=3B=22=3EBDT 550.00=3C/td=3E
+			=3C/tr=3E
+	=09
+		=09
+					=3Ctr=3E
+				=3Ctd=3E1. Shirt - 1								=3C/td=3E
+				=3Ctd=3EBDT 500.00=3C/td=3E
+				=3Ctd=3E1=3C/td=3E
+				=3Ctd style=3D=22text-align:right=3B=22=3EBDT 500.00=3C/td=3E
+			=3C/tr=3E
+	=09
+		=09
+		=09
+ =3Ctd colspan=3D=223=22 style=3D=22text-align:right=3Bborder-top:2px solid=
+ =23000000=3B=22=3ESub Total=3C/td=3E
+		=3Ctd style=3D=22text-align:right=3Bborder-top:2px solid =23000000=3B=22=
+=3EBDT 1,050.00=3C/td=3E
+ 		=20
+					 		=3Ctr=3E
+		=3C/tr=3E
+	=09
+	=09
+		=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22border-top: 2px solid black=3B font-w=
+eight: bold=3B text-align:right=3B=22=3ETotal=3C/td=3E
+			=3Ctd style=3D=22border-top: 2px solid black=3B font-weight: bold=3B tex=
+t-align:right=22=3EBDT 1,050.00=3C/td=3E
+		=3C/tr=3E
+
+=09
+					=3Ctr=3E
+				=3Ctd colspan=3D=223=22 style=3D=22text-align:right=3B=22=3E=5B-=5D Cas=
+h =3C/td=3E
+				=3Ctd style=3D=22text-align:right=3B=22=3EBDT 1,050.00=3C/td=3E
+			=3C/tr=3E
+	=09
+				=3Ctr=3E
+			=3Ctd colspan=3D=223=22 style=3D=22text-align:right=3B font-weight: bold=
+=3B=22=3E Change Due =3C/td=3E
+			=3Ctd style=3D=22text-align:right=3B font-weight: bold=3B=22=3EBDT 0.00=
+=3C/td=3E
+		=3C/tr=3E
+
+	=3C/table=3E
+ =3Cp style=3D=22font-size:13px=3B padding:0px=3B text-align: left=3B=22=3E=
+In Word: One Thousand and Fifty Taka Only=3C/p=3E
+ =3Cbr=3E
+	=3Cdiv id=3D=22sale=5Freturn=5Fpolicy=22 style=3D=22text-align:center=22=
+=3E
+		=2A Any product you return must be in the same condition you received it =
+and in the original packaging. Please keep the receipt =2A	=3C/div=3E
+
+=3C/div=3E
+
+--B_ALT_5d1583cf97646--</pre>
