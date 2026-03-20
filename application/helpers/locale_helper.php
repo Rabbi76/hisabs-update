@@ -119,7 +119,7 @@ function to_quantity_decimals($number)
 function to_decimals($number, $decimals, $type = 1)
 {
     // ignore empty strings and return
-    // NOTE: do not change it to empty otherwise tables will show a 0 with no decimal nor currency symbol
+    // NOTE: do not use empty() here: empty('0') is true and would drop valid zero values in tables
     if (!isset($number)) {
         return $number;
     }
@@ -128,6 +128,11 @@ function to_decimals($number, $decimals, $type = 1)
 
     if (!_locale_has_intl()) {
         return _to_decimals_fallback($number, $decimals, $is_currency);
+    }
+
+    // PHP 8.1+ NumberFormatter::format() requires int|float, not string (e.g. '' from new-item forms)
+    if (!is_numeric($number)) {
+        return $number;
     }
 
     $config = get_instance()->config;
@@ -139,7 +144,7 @@ function to_decimals($number, $decimals, $type = 1)
     }
     $fmt->setSymbol(\NumberFormatter::CURRENCY_SYMBOL, $config->item('currency_symbol'));
 
-    return $fmt->format($number);
+    return $fmt->format((float) $number);
 }
 
 function parse_decimals($number)

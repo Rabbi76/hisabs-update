@@ -230,19 +230,23 @@ class Items extends Secure_Controller
 			// else just pick that file
 			$images = glob('./uploads/item_pics/' . $item_info->pic_filename);
 		}
-		$data['image_path'] = sizeof($images) > 0 ? base_url($images[0]) : '';
-	
+		if($images === FALSE)
+		{
+			$images = array();
+		}
+		$data['image_path'] = count($images) > 0 ? base_url($images[0]) : '';
 
 		$stock_locations = $this->Stock_location->get_undeleted_all()->result_array();
-        foreach($stock_locations as $location)
-        {
+		$location_array = array();
+		foreach($stock_locations as $location)
+		{
 			$location = $this->xss_clean($location);
 
 			$quantity = $this->xss_clean($this->Item_quantity->get_item_quantity($item_id, $location['location_id'])->quantity);
 			$quantity = ($item_id == -1) ? 0 : $quantity;
 			$location_array[$location['location_id']] = array('location_name' => $location['location_name'], 'quantity' => $quantity);
-			$data['stock_locations'] = $location_array;
-        }
+		}
+		$data['stock_locations'] = $location_array;
 
 		$this->load->view('items/form', $data);
 	}
